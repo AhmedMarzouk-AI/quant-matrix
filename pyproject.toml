@@ -1,0 +1,10 @@
+[project]
+name = "quant-matrix"
+version = "0.1.0"
+description = "Cross-sectional factor research on 49 US industry portfolios, walk-forward"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24", "pandas>=2.0", "matplotlib>=3.7"]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
